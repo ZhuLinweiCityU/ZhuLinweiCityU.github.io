@@ -58,6 +58,11 @@ redirect_from:
 - 天津市人民政府奖学金，2010                      
 - 全国大学生数学建模竞赛天津赛区一等奖，2009    
 
+
+## 🤝 学术服务
+• Associate Editor, IEEE Transactions on Image Processing (CCF A 类期刊）
+
+
 ## 👨‍🎓 学生培养
 
 | 姓名 | 培养单位 | 入学时间 | 学位 | 主要学术成果 | 毕业去向/状态 |
